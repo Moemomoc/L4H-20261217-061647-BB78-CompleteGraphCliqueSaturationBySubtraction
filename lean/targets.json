@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-061647-BB78-CompleteGraphCliqueSaturationBySubtraction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "39e0480b0da8b080c9949867daa1a79cb96b2d40379378bea01361aed0da522f",
+      "source": {
+        "revision": "c0686134dc729d9df688115b0c85d9bdbfd75706",
+        "path": "README.md",
+        "sha256": "77361c3bd902785c1f6ac5407ad43d2ca17ecf0a8d7b958d2193f82d97edd391",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "J. W. Moon"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, complete graphs with subtraction",
+        "prior_credit": "Erdős, Hajnal and Moon proved this formula. The survey states and proves the numerical equality with subtraction."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge k\\ge2$, $\\operatorname{sat}(K_n,K_k)=\\binom n2-\\binom{n-k+2}2$.",
+          "title": "The Erdős, Hajnal and Moon formula for clique saturation",
+          "value": "The missing edges form a complete set of pairs on the independent part of an extremal construction."
+        },
+        "zh": {
+          "statement": "对 $n\\ge k\\ge2$，有 $\\operatorname{sat}(K_n,K_k)=\\binom n2-\\binom{n-k+2}2$。",
+          "title": "Erdős、Hajnal 和 Moon 的完全图饱和数公式",
+          "value": "在一个极值构造中，缺边恰是独立部内的所有点对。"
+        }
+      }
+    }
+  }
 }
