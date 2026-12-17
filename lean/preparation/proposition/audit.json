@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "二阶宿主配二阶禁团时唯一允许边集是空集。",
+      "clause": "order",
+      "conclusion": "两个阶数取遍定理的闭区间，包括相等的端点。",
+      "definitions": "宿主顶点取有限序数，每个二元子集编码一条边。",
+      "dependencies": "自然数大小约束保证先相减再加二不发生截断。",
+      "hypotheses": "禁团阶数不超过宿主，保证能选择相应的顶点子集。",
+      "nonvacuity": "取三阶宿主与二阶禁团已得到另一允许输入。",
+      "quantifiers": "同时遍历完全图阶数及从二到该阶数的禁团大小。",
+      "scope_and_credit": "页面讨论与综述定理一对阶数的范围完全一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "团阶等于宿主阶数时唯一禁图包含所有宿主边。",
+      "clause": "cliques",
+      "conclusion": "无禁团且补任一缺边成团，等同完全宿主中的饱和。",
+      "definitions": "对每个点集取所有二元子集组成该团的边集。",
+      "dependencies": "有限幂集按基数过滤，排除了缺点或重合顶点。",
+      "hypotheses": "禁团边集包含在候选内即可成团，允许团外还有边。",
+      "nonvacuity": "从完整宿主去掉大独立部的内部边给出具体饱和例。",
+      "quantifiers": "遍历每个恰有指定团阶个顶点的子集。",
+      "scope_and_credit": "依据综述普通团饱和的定义，不要求极值图唯一。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "禁团阶数二时差为零，同阶时恰缺一边。",
+      "clause": "difference",
+      "conclusion": "差式恰为一个大独立部与其余完全图连接后的边数。",
+      "definitions": "从所有点对中扣除宿主阶减去团阶再加二个点的内部对。",
+      "dependencies": "以每条缺边及补成团的补集配对，集合对不等式限制缺边总数。",
+      "hypotheses": "被扣点集规模不大于宿主阶数，天然满足减法单调条件。",
+      "nonvacuity": "在大独立部内补边后连同外面所有点恰构成禁团。",
+      "quantifiers": "存在达到差式的图并对全部同类图给出该下界。",
+      "scope_and_credit": "综述定理一给出数值，定理三后的证明支撑下界。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fe24ba614da592bbe5864136663760406d9221157c76a966b241cb862c3a28d0",
+  "repository": "lean4human/L4H-20261217-061647-BB78-CompleteGraphCliqueSaturationBySubtraction",
+  "reviewer_operation": "site-review-g4m6G6gTeKR3KprTwK1SgJFTZ9nQ1eE7mboXwqBH4vc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对引用综述第四页定理一和定理三后的计数证明，所有禁团由点子集生成。取一个大独立部再与其余团完全相连得到上界，缺边的集合对不等式给出下界。",
+  "source_digest": "77361c3bd902785c1f6ac5407ad43d2ca17ecf0a8d7b958d2193f82d97edd391",
+  "target_id": "proposition"
+}
