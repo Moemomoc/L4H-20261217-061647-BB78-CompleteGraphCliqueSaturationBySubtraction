@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "39e0480b0da8b080c9949867daa1a79cb96b2d40379378bea01361aed0da522f",
-      "source": {
-        "revision": "c0686134dc729d9df688115b0c85d9bdbfd75706",
-        "path": "README.md",
-        "sha256": "77361c3bd902785c1f6ac5407ad43d2ca17ecf0a8d7b958d2193f82d97edd391",
-        "authors": [
-          "Paul Erdős",
-          "András Hajnal",
-          "J. W. Moon"
-        ],
-        "locator": "Open Problem Garden, node 60002, Discussion, complete graphs with subtraction",
-        "prior_credit": "Erdős, Hajnal and Moon proved this formula. The survey states and proves the numerical equality with subtraction."
-      },
       "reading": {
         "en": {
           "statement": "For $n\\ge k\\ge2$, $\\operatorname{sat}(K_n,K_k)=\\binom n2-\\binom{n-k+2}2$.",
@@ -37,7 +23,45 @@
           "title": "Erdős、Hajnal 和 Moon 的完全图饱和数公式",
           "value": "在一个极值构造中，缺边恰是独立部内的所有点对。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For clique order two only the empty graph is saturated. At equal orders a complete graph missing one edge is saturated.",
+        "correspondence": {
+          "conclusion": "For $n\\ge k\\ge2$, $\\operatorname{sat}(K_n,K_k)=\\binom n2-\\binom{n-k+2}2$.",
+          "correspondence": "The two terms count all pairs and the largest possible number of missing pairs. Unordered edges are two-element sets. The minimum includes a witness and a universal lower bound.",
+          "definitions": "Unordered edges are two-element sets. The minimum includes a witness and a universal lower bound.",
+          "hypotheses": "For a finite simple graph with edge set $E$, a spanning edge set $F$ is saturated for a family $\\mathcal C$ of forbidden edge sets if it contains none of them but adding any one missing host edge creates one. Write $\\operatorname{sat}$ for the fewest edges in such an $F$. Use the complete graph on $n$ vertices. Each $k$-subset contributes its set of all pairs to $\\mathcal C$.",
+          "reviewer": "site-review-g4m6G6gTeKR3KprTwK1SgJFTZ9nQ1eE7mboXwqBH4vc",
+          "scope": "Join a clique of order k minus two to an independent set on the remaining vertices. For the lower bound associate to every missing pair the complement of a clique completed by that pair, as in the survey proof.",
+          "source_statement": "For $n\\ge k\\ge2$, $\\operatorname{sat}(K_n,K_k)=\\binom n2-\\binom{n-k+2}2$."
+        },
+        "dependencies": "Finite sets, cardinality and elementary arithmetic.",
+        "domains": "Finite complete graphs with at least two vertices and clique order between two and the host order.",
+        "evidence": {
+          "audit_sha256": "22027c1f1522d40db7d108d0c8e866de998217f3d6249508fffbbf58f7d4d329",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fe24ba614da592bbe5864136663760406d9221157c76a966b241cb862c3a28d0"
+        },
+        "nonvacuity": "Begin with no edges and greedily add a host edge whenever this creates no forbidden copy. Finiteness gives a saturated spanning subgraph.",
+        "preparer": "site-publication-c0686134dc729d9df688115b0c85d9bdbfd75706",
+        "reviewer": "site-review-g4m6G6gTeKR3KprTwK1SgJFTZ9nQ1eE7mboXwqBH4vc",
+        "source_sha256": "77361c3bd902785c1f6ac5407ad43d2ca17ecf0a8d7b958d2193f82d97edd391",
+        "target_digest": "39e0480b0da8b080c9949867daa1a79cb96b2d40379378bea01361aed0da522f"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "J. W. Moon"
+        ],
+        "locator": "Open Problem Garden, node 60002, Discussion, complete graphs with subtraction",
+        "path": "README.md",
+        "prior_credit": "Erdős, Hajnal and Moon proved this formula. The survey states and proves the numerical equality with subtraction.",
+        "revision": "c0686134dc729d9df688115b0c85d9bdbfd75706",
+        "sha256": "77361c3bd902785c1f6ac5407ad43d2ca17ecf0a8d7b958d2193f82d97edd391"
+      },
+      "state": "ready",
+      "target_digest": "39e0480b0da8b080c9949867daa1a79cb96b2d40379378bea01361aed0da522f"
     }
   }
 }
